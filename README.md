@@ -1,0 +1,2 @@
+Raahi — AI-Based Women Safety Route Advisor (UI Prototype)
+A front-end prototype of the app described in AI-Based Women Safety Route Advisor for Cab and Solo Travel (KIIT School of Electronics Engineering final-year project). This repo is the UI layer — a working React app with realistic mock data standing in for the trained route-scoring model and a live GPS feed, so the product experience can be demoed, tested, and iterated on before the ML/backend pieces are wired in.
